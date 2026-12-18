@@ -1,7 +1,5 @@
-
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
 
-/* GLOBAL */
 * {
   margin: 0;
   padding: 0;
@@ -90,7 +88,6 @@ label {
   font-weight: 500;
 }
 
-/* TRACE LOGO */
 .trace-logo {
   display: flex;
   align-items: center;
@@ -135,7 +132,6 @@ label {
   margin-bottom: 5px;
 }
 
-/* BUTTONS */
 .primary-btn {
   padding: 14px 23px;
   border: 0;
@@ -251,7 +247,6 @@ label {
   letter-spacing: 2px;
 }
 
-/* SIDEBAR AND MAIN LAYOUT */
 .app-layout {
   display: flex;
   min-height: 100vh;
@@ -370,7 +365,6 @@ label {
   letter-spacing: 0;
 }
 
-/* DASHBOARD */
 .dashboard {
   width: 100%;
   max-width: 1150px;
@@ -497,7 +491,6 @@ label {
   max-width: 180px;
 }
 
-/* FRAGRANCE COLLECTION */
 .fragrance-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -584,7 +577,6 @@ label {
   background: #fff0f0;
 }
 
-/* EMPTY COLLECTION */
 .empty-state {
   padding: 75px 20px;
   border: 1px dashed #decbd1;
@@ -608,7 +600,6 @@ label {
   margin-top: 22px;
 }
 
-/* ORIGINAL TRACE BOTTLE */
 .perfume-bottle {
   position: relative;
   display: flex;
@@ -693,7 +684,6 @@ label {
   opacity: .7;
 }
 
-/* BOTTLE SHAPES */
 .silhouette-flacon .bottle-body {
   border-radius: 12px 12px 18px 18px;
 }
@@ -746,7 +736,6 @@ label {
   background: linear-gradient(110deg,rgba(255,255,255,.65),var(--bottle-color),rgba(255,255,255,.45));
 }
 
-/* CAP FINISHES */
 .cap-brushed-brass .bottle-cap {
   background: linear-gradient(90deg,#9c8059,#e5c99a,#a88a61);
 }
@@ -770,7 +759,6 @@ label {
   background: linear-gradient(90deg,#99938b,#d5cec3,#99938b);
 }
 
-/* LIQUID ANIMATION */
 .pour-effect {
   position: absolute;
   inset: 0;
@@ -867,7 +855,6 @@ label {
   }
 }
 
-/* CREATION STUDIO */
 .studio-page {
   width: 100%;
   max-width: 1250px;
@@ -958,7 +945,6 @@ label {
   font-size: 10px;
 }
 
-/* BOTTLE STYLE OPTIONS */
 .bottle-options {
   display: grid;
   grid-template-columns: repeat(3,1fr);
@@ -987,7 +973,6 @@ label {
   font-weight: 700;
 }
 
-/* COLOUR PICKER */
 .color-picker-container {
   margin: 10px 0 23px;
   padding: 17px;
@@ -1101,7 +1086,6 @@ label {
   outline: 2px solid #765969;
 }
 
-/* BOTTLE EDITION AND SERIAL */
 .pairing-box {
   margin: 18px 0 22px;
   padding: 16px;
@@ -1196,7 +1180,6 @@ label {
   padding: 17px;
 }
 
-/* LIVE PREVIEW */
 .preview-panel {
   position: sticky;
   top: 25px;
@@ -1295,7 +1278,6 @@ label {
   text-align: right;
 }
 
-/* SCENT ACCORD BALANCE */
 .accord-box {
   margin: 16px 0;
   padding: 12px 14px;
@@ -1342,7 +1324,6 @@ label {
   transition: width .35s ease, background-color .35s ease;
 }
 
-/* FOOTER */
 .main-footer {
   display: flex;
   justify-content: space-between;
@@ -1358,7 +1339,6 @@ label {
   color: #b39ca4;
 }
 
-/* DELETE MODAL */
 .modal-overlay {
   position: fixed;
   inset: 0;
@@ -1412,7 +1392,6 @@ label {
   color: #fff;
 }
 
-/* RESPONSIVE DESIGN */
 @media (max-width: 1050px) {
   .fragrance-grid {
     grid-template-columns: repeat(2,minmax(0,1fr));
